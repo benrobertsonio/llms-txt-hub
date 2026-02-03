@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@next/third-parties": "^15.2.4",
-    "next": "15.2.4",
+    "next": "16.1.5",
     "next-plausible": "*",
     "react": "^19.1.0",
     "server-only": "^0.0.1"
